@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -32,5 +34,6 @@ the notes of the version's GitHub Release.
   "off" only until "Test the bridge" is pressed twice.
 - "Test the bridge" button; a v6 bridge checked at most every 5 min.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-milight/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-milight/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-milight/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-milight/releases/tag/v0.1.1
