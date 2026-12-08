@@ -133,3 +133,5 @@ nouveau.
 - La roue des couleurs des ampoules v6 vient d’une bibliothèque libre
   (node-milight-promise) et n’a pas été vérifiée sur une vraie ampoule : une
   couleur peut être un peu décalée.
+
+MiLight et son logo sont des marques de leur titulaire.

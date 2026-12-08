@@ -38,3 +38,5 @@ The protocol is the one published on the LimitlessLED developer page. The
 colour offsets of the v6 bulbs come from
 [node-milight-promise](https://github.com/mwittig/node-milight-promise) (MIT,
 Marcus Wittig). See `THIRD_PARTY_NOTICES.md`.
+
+MiLight and its logo are trademarks of their respective owner.

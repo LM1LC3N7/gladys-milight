@@ -124,3 +124,5 @@ bridge** twice within 2 minutes to accept the new one.
 - The colour wheel of the v6 bulbs is taken from an open-source library
   (node-milight-promise) and has not been checked on a real bulb: a colour
   may be slightly shifted.
+
+MiLight and its logo are trademarks of their respective owner.

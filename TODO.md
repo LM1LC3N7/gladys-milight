@@ -70,3 +70,4 @@ up to date at the end of every milestone.
 - **Timings**: 100 ms between datagrams; v6 acknowledgement awaited 600 ms,
   a command sent once more if missing (never over a newer one); every answer
   to Gladys within 3.4 s.
+- 2026-12-08 — Logo: not found; mi-light.com is a parked page (redirects to /lander), limitlessled.com and milight.com are unreachable; futlight.com now redirects to miboxer.com, which shows the MiBoxer logo, not MiLight's, so none is used. Holder not readable anywhere: notice says 'their respective owner'.
