@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Docs: trademark notice for MiLight (no logo: no official site shows it)
@@ -38,6 +40,7 @@ the notes of the version's GitHub Release.
   "off" only until "Test the bridge" is pressed twice.
 - "Test the bridge" button; a v6 bridge checked at most every 5 min.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-milight/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-milight/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-milight/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-milight/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-milight/releases/tag/v0.1.1
